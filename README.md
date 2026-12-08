@@ -65,7 +65,7 @@ Each problem will include:
 
 ## 🔗 Coding Profile
 
-[LeetCode Profile](https://leetcode.com/)
+[LeetCode Profile](https://leetcode.com/u/Poojaa347/)
 
 ---
 
