@@ -6,7 +6,7 @@ A curated collection of important LeetCode problems with optimized **Java and Py
 
 This repository documents my coding interview preparation journey through solving Data Structures and Algorithms problems.
 
-With **301 problems solved on LeetCode**, this repository focuses on maintaining clean, optimized, and easy-to-understand solutions to frequently asked coding interview problems.
+With **300+ problems solved on LeetCode**, this repository focuses on maintaining clean, optimized, and easy-to-understand solutions to frequently asked coding interview problems.
 
 ## 🛠️ Languages Used
 
