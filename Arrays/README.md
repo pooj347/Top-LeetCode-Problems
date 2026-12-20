@@ -1,20 +1,41 @@
-# Arrays
+# Arrays – LeetCode Problems
 
-A collection of important LeetCode array problems with optimized Java and Python solutions.
+A curated collection of frequently asked Array problems with optimized Java and Python implementations.
 
-## Problems
+## Problems Solved
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | Two Sum | Easy |
-| 2 | Best Time to Buy and Sell Stock | Easy |
-| 3 | Contains Duplicate | Easy |
-| 4 | Product of Array Except Self | Medium |
-| 5 | Maximum Subarray | Medium |
-| 6 | 3Sum | Medium |
-| 7 | Maximum Product Subarray | Medium |
-| 8 | Container With Most Water | Medium |
-| 9 | Merge Intervals | Medium |
-| 10 | Trapping Rain Water | Hard |
+| # | Problem | LeetCode | Difficulty |
+|---|---|---|---|
+| 1 | Two Sum | [Problem 1](https://leetcode.com/problems/two-sum/) | Easy |
+| 2 | Best Time to Buy and Sell Stock | [Problem 121](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy |
+| 3 | Contains Duplicate | [Problem 217](https://leetcode.com/problems/contains-duplicate/) | Easy |
+| 4 | Product of Array Except Self | [Problem 238](https://leetcode.com/problems/product-of-array-except-self/) | Medium |
+| 5 | Maximum Subarray | [Problem 53](https://leetcode.com/problems/maximum-subarray/) | Medium |
+| 6 | 3Sum | [Problem 15](https://leetcode.com/problems/3sum/) | Medium |
+| 7 | Maximum Product Subarray | [Problem 152](https://leetcode.com/problems/maximum-product-subarray/) | Medium |
+| 8 | Container With Most Water | [Problem 11](https://leetcode.com/problems/container-with-most-water/) | Medium |
+| 9 | Merge Intervals | [Problem 56](https://leetcode.com/problems/merge-intervals/) | Medium |
+| 10 | Trapping Rain Water | [Problem 42](https://leetcode.com/problems/trapping-rain-water/) | Hard |
 
-Each problem will have Java and Python implementations with time and space complexity analysis.
+## Concepts Covered
+
+- Array Traversal
+- Hashing
+- Prefix and Suffix Products
+- Kadane's Algorithm
+- Sorting
+- Two Pointers
+- Greedy Techniques
+- Dynamic Programming
+
+## Languages
+
+- Java
+- Python
+
+## Complexity Analysis
+
+Each solution includes time and space complexity analysis.
+
+**Progress: 10 / 10 problems completed**
+
